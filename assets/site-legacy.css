@@ -1,0 +1,11 @@
+/* added to the 12 original city pages: mobile table scroll + lead box */
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.tw table{min-width:520px}
+.lead{background:#eff6ff;border:1px solid #bfdbfe;border-radius:12px;padding:6px 18px 14px;margin:22px 0}
+.lead .btn{display:inline-block;background:#c2410c;color:#fff;padding:12px 18px;border-radius:8px;text-decoration:none;font-weight:700;min-height:44px}
+.lf label{display:block;font-weight:600;margin:6px 0 4px}
+.lfr{display:flex;flex-wrap:wrap;gap:8px}
+.lfr input{flex:1 1 220px;padding:12px;border:1px solid #94a3b8;border-radius:8px;font-size:16px}
+.lfr button{padding:12px 18px;border:0;border-radius:8px;background:#0b63ce;color:#fff;font-weight:700;font-size:16px;cursor:pointer}
+.small{font-size:13px;color:#475569}
+ul.near{columns:2;padding-left:18px}@media(max-width:640px){ul.near{columns:1}}
