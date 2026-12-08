@@ -6,6 +6,12 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta name="theme-color" content="#0b1b33">
+<link rel="stylesheet" href="assets/brand.css">
 <title>Seasonal Snow Contract Pricer: price snow contracts on 30 winters of local storm data</title>
 <meta name="description" content="Enter a ZIP, trigger depth and your cost per push. See pushes per winter since 1996-97 from NOAA station data, a seasonal price for an 80th-percentile winter, and how many winters it would have lost money.">
 <link rel="canonical" href="https://yarosim.github.io/snow-contract-pricer/">
@@ -36,6 +42,7 @@ ul.check{list-style:none;padding:0}ul.check li:before{content:"✔ ";color:#1580
 </style>
 </head>
 <body>
+<div class="scp-bar" role="banner"><div class="scp-in"><a class="scp-home" href="index.html" aria-label="Seasonal Snow Contract Pricer home"><img src="assets/logo.svg" width="34" height="34" alt=""><span>Seasonal Snow Contract Pricer</span></a><nav class="scp-nav" aria-label="Main"><a href="snow/index.html">City storm data</a><a href="guides/how-to-price-a-seasonal-snow-contract.html">Pricing guide</a><a href="free-storm-table.html">Free storm table</a><a class="scp-buy" href="index.html#pricing">Get the Pricer</a></nav></div></div>
 <header class="hero"><div class="wrap">
   <p style="font-weight:700;color:#93c5fd;margin:0 0 6px">For snow plow &amp; ice management contractors · 2026–27 pre-season</p>
   <h1>Price seasonal snow contracts on 30 winters of real local storms, not a guess.</h1>
@@ -94,6 +101,7 @@ ul.check{list-style:none;padding:0}ul.check li:before{content:"✔ ";color:#1580
   <p class="small">No email required. Print it or save it as a PDF from your browser.</p>
 </div></section>
 
+<section><div class="wrap"><h2>Storm counts for 162 cities, and a pricing guide</h2><p>See how many storms of 1", 2", 3", 4" and 6" hit your area each winter since 1996-97, free, for 162 cities in 32 states, or enter your ZIP code. Then read the step-by-step guide to turning those counts into a seasonal price.</p><p><a class="cta" href="snow/index.html">Find your city or ZIP</a> <a class="cta" style="background:#0b63ce" href="guides/how-to-price-a-seasonal-snow-contract.html">How to price a seasonal snow contract</a></p></div></section>
 <section><div class="wrap">
   <h2>FAQ</h2>
   <details><summary>Isn't NOAA weather data free?</summary><p>Yes, and this tool is built on it. What you're paying for is the processing: 30 winters of daily records turned into storm and push counts at your trigger for 1,445 stations, the percentile pricing, the loss backtest and a client-ready report, in seconds instead of hours in a spreadsheet.</p></details>
@@ -135,5 +143,6 @@ ul.check{list-style:none;padding:0}ul.check li:before{content:"✔ ";color:#1580
 <input type="hidden" name="_subject" value="[FEEDBACK] snow-contract-pricer"><input type="hidden" name="_captcha" value="false"><input type="hidden" name="_template" value="table"><input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off"><input type="hidden" name="_next" value="https://yarosim.github.io/snow-contract-pricer/?feedback=thanks">
 <label for="ux-fb-msg"><strong>Feedback?</strong> Tell us what would make this more useful.</label><br><textarea id="ux-fb-msg" name="message" required rows="3" style="width:100%;max-width:560px;padding:10px;border:1px solid #555;border-radius:6px"></textarea><br><label for="ux-fb-email">Email (optional)</label> <input id="ux-fb-email" type="email" name="email" style="padding:8px;border:1px solid #555;border-radius:6px"> <button type="submit" style="padding:10px 16px;border:0;border-radius:6px;background:#1a56db;color:#fff;font-weight:700;cursor:pointer">Send feedback</button></form>
 </section>
+<div class="scp-foot" role="contentinfo"><div class="scp-in"><a class="scp-home" href="index.html" aria-label="Seasonal Snow Contract Pricer home"><img src="assets/logo.svg" width="34" height="34" alt=""><span>Seasonal Snow Contract Pricer</span></a><p><a href="snow/index.html">Storms per winter by city</a> · <a href="guides/how-to-price-a-seasonal-snow-contract.html">How to price a seasonal snow contract</a> · <a href="free-storm-table.html">Free 12-metro storm table</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms &amp; refunds</a> · <a href="mailto:pnsgloballlc@gmail.com">pnsgloballlc@gmail.com</a></p><p class="scp-small">Snow data: NOAA NCEI GHCN-Daily station records (public domain), winters 1996-97 to 2025-26. Historical observations, not a forecast or guarantee. Not affiliated with NOAA. © 2026 Seasonal Snow Contract Pricer.</p></div></div>
 </body>
 </html>
