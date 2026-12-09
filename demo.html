@@ -42,8 +42,21 @@ svg text{font-size:10px;fill:#475569}
 @media print{header,.no-print,#controls{display:none!important}main{display:block}.card{border:none;padding:0}.print-only{display:block}body{background:#fff}}
 </style>
 <style>#dist,#bt{display:block;max-width:100%;overflow-x:auto}main>*,.row>*,.card{min-width:0}</style>
+<link rel="canonical" href="https://yarosim.github.io/snow-contract-pricer/demo.html">
+<meta property="og:site_name" content="Seasonal Snow Contract Pricer">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Seasonal Snow Contract Pricer — 30 winters of local snow events">
+<meta property="og:description" content="Free demo of the Seasonal Snow Contract Pricer: 12 metro NOAA stations, trigger depth, cost per push, percentile pricing and loss backtest.">
+<meta property="og:url" content="https://yarosim.github.io/snow-contract-pricer/demo.html">
+<meta property="og:image" content="https://yarosim.github.io/snow-contract-pricer/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Seasonal Snow Contract Pricer — 30 winters of local snow events">
+<meta name="twitter:description" content="Free demo of the Seasonal Snow Contract Pricer: 12 metro NOAA stations, trigger depth, cost per push, percentile pricing and loss backtest.">
+<meta name="twitter:image" content="https://yarosim.github.io/snow-contract-pricer/assets/og.png">
 </head>
-<body>
+<body data-scp-sticky="off">
 <div class="scp-bar scp-ifr" role="banner"><div class="scp-in"><a class="scp-home" href="index.html" aria-label="Seasonal Snow Contract Pricer home"><img src="assets/logo.svg" width="34" height="34" alt=""><span>Seasonal Snow Contract Pricer</span></a><nav class="scp-nav" aria-label="Main"><a href="snow/index.html">City storm data</a><a href="guides/how-to-price-a-seasonal-snow-contract.html">Pricing guide</a><a href="free-storm-table.html">Free storm table</a><a class="scp-buy" href="index.html#pricing">Get the Pricer</a></nav></div></div>
 <header>
   <h1>❄ Seasonal Snow Contract Pricer <span id="edition" style="font-weight:400;font-size:13px;color:#93c5fd"></span></h1>
@@ -192,6 +205,7 @@ $('csvBtn').onclick=()=>{if(!lastRows.length)return;const k=Object.keys(lastRows
 const defSt=states.includes(D.defaultState)?D.defaultState:states[0];$('state').value=defSt;
 const defIdx=S.findIndex(s=>s.id===D.defaultStation);fillStations(defSt,defIdx>=0&&S[defIdx].st===defSt?defIdx:null);
 </script>
-<div class="scp-foot scp-ifr" role="contentinfo"><div class="scp-in"><a class="scp-home" href="index.html" aria-label="Seasonal Snow Contract Pricer home"><img src="assets/logo.svg" width="34" height="34" alt=""><span>Seasonal Snow Contract Pricer</span></a><p><a href="snow/index.html">Storms per winter by city</a> · <a href="guides/how-to-price-a-seasonal-snow-contract.html">How to price a seasonal snow contract</a> · <a href="free-storm-table.html">Free 12-metro storm table</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms &amp; refunds</a> · <a href="mailto:pnsgloballlc@gmail.com">pnsgloballlc@gmail.com</a></p><p class="scp-small">Snow data: NOAA NCEI GHCN-Daily station records (public domain), winters 1996-97 to 2025-26. Historical observations, not a forecast or guarantee. Not affiliated with NOAA. © 2026 Seasonal Snow Contract Pricer.</p></div></div><script>if(window.self!==window.top){var x=document.querySelectorAll('.scp-ifr');for(var i=0;i<x.length;i++)x[i].style.display='none';}</script>
+<div class="scp-foot scp-ifr" role="contentinfo"><div class="scp-in"><a class="scp-home" href="index.html" aria-label="Seasonal Snow Contract Pricer home"><img src="assets/logo.svg" width="34" height="34" alt=""><span>Seasonal Snow Contract Pricer</span></a><p><a href="snow/index.html">Storms per winter by city</a> · <a href="guides/how-to-price-a-seasonal-snow-contract.html">How to price a seasonal snow contract</a> · <a href="guides/seasonal-vs-per-push-snow-contract.html">Seasonal vs per-push</a> · <a href="guides/snow-plow-trigger-depth-contract-language.html">Trigger depth language</a> · <a href="free-storm-table.html">Free 12-metro storm table</a> · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms &amp; refunds</a> · <a href="mailto:pnsgloballlc@gmail.com">pnsgloballlc@gmail.com</a></p><p class="scp-small">Snow data: NOAA NCEI GHCN-Daily station records (public domain), winters 1996-97 to 2025-26. Historical observations, not a forecast or guarantee. Not affiliated with NOAA. © 2026 Seasonal Snow Contract Pricer.</p></div></div><script>if(window.self!==window.top){var x=document.querySelectorAll('.scp-ifr');for(var i=0;i<x.length;i++)x[i].style.display='none';}</script>
+<script src="assets/utm.js"></script>
 </body>
 </html>
